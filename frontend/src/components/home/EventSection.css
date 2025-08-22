@@ -1,0 +1,17 @@
+.event-image {
+  width: 100%;
+  height: 150px; /* Fixed height for consistency */
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+/* Customizing Swiper's navigation and pagination colors */
+.event-section .swiper-button-next,
+.event-section .swiper-button-prev {
+  color: var(--primary-color);
+}
+
+.event-section .swiper-pagination-bullet-active {
+  background: var(--primary-color);
+}

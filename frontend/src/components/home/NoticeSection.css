@@ -1,0 +1,26 @@
+.notice-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.notice-item {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.notice-item:last-child {
+  border-bottom: none;
+}
+
+.notice-item a {
+  text-decoration: none;
+  color: #333;
+  font-size: 0.9rem;
+  transition: color 0.2s ease;
+}
+
+.notice-item a:hover {
+  color: var(--primary-color);
+  text-decoration: none;
+}

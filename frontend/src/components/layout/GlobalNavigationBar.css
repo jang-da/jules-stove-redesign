@@ -1,0 +1,58 @@
+.gnb {
+  background-color: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 0 20px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.gnb-container {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.gnb-brand {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.gnb-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.gnb-links a {
+  color: var(--dark-gray);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease-in-out;
+}
+
+.gnb-links a:hover {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+
+.gnb-logout-btn {
+  background-color: transparent;
+  color: var(--dark-gray);
+  border: 1px solid #ccc;
+  padding: 5px 15px;
+  font-size: 0.9rem;
+}
+
+.gnb-logout-btn:hover {
+  background-color: var(--light-gray);
+  color: var(--primary-color);
+}

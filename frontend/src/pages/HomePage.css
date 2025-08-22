@@ -1,0 +1,22 @@
+.home-grid {
+  display: grid;
+  grid-template-columns: 280px 1fr 280px; /* Left, Center, Right columns */
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.notice-section,
+.event-section {
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 20px;
+  height: fit-content; /* Make section height fit its content */
+}
+
+.section-title {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
